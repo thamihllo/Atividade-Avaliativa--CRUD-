@@ -1,0 +1,26 @@
+/* Estilo básico do input */
+input[type="text"] {
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 0.95rem;
+  border: 1px solid rgba(204, 204, 204, 0.165);
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+  margin-bottom: 0.3rem;
+  background-color: white;
+}
+
+/* Foco do input */
+input[type="text"]:focus {
+  border-color: #052646;
+  box-shadow: 0 0 3px rgba(0, 123, 247, 0.4);
+}
+
+/* Mensagem de erro */
+p {
+  font-size: 0.85rem;
+  color: #581111;
+  margin: 0.2rem 0 0;
+}
